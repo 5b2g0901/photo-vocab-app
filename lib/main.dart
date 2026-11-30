@@ -29,7 +29,7 @@ class PhotoVocabApp extends StatelessWidget {
       theme: ThemeData(
         scaffoldBackgroundColor: AppColors.background,
         colorScheme: ColorScheme.fromSeed(
-          seedColor: AppColors.accent,
+          seedColor: const Color.fromRGBO(128, 171, 215, 1),
           primary: AppColors.accent,
         ),
         useMaterial3: true,

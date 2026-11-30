@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "284899768293",
+    "project_id": "photo-vocab",
+    "storage_bucket": "photo-vocab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:284899768293:android:04bd59922aa7313f95610c",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKxAw33euA0WEp_8VoRXs1pphdCnoY9zg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

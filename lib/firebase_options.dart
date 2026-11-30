@@ -21,10 +21,7 @@ class DefaultFirebaseOptions {
     }
     switch (defaultTargetPlatform) {
       case TargetPlatform.android:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for android - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return android;
       case TargetPlatform.iOS:
         return ios;
       case TargetPlatform.macOS:
@@ -79,5 +76,13 @@ class DefaultFirebaseOptions {
     authDomain: 'photo-vocab.firebaseapp.com',
     storageBucket: 'photo-vocab.firebasestorage.app',
     measurementId: 'G-97K5S15W60',
+  );
+
+  static const FirebaseOptions android = FirebaseOptions(
+    apiKey: 'AIzaSyAKxAw33euA0WEp_8VoRXs1pphdCnoY9zg',
+    appId: '1:284899768293:android:04bd59922aa7313f95610c',
+    messagingSenderId: '284899768293',
+    projectId: 'photo-vocab',
+    storageBucket: 'photo-vocab.firebasestorage.app',
   );
 }
