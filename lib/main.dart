@@ -12,6 +12,7 @@ import 'package:flutter_application_1/widgets/common_widgets.dart';
 // 應用程式進入點：先初始化 Firebase 再啟動應用程式
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  
   await Firebase.initializeApp(
     options: DefaultFirebaseOptions.currentPlatform,
   );
